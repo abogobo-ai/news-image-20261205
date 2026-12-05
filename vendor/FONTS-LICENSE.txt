@@ -1,0 +1,13 @@
+DejaVu fonts — license note
+============================
+
+The files DejaVuSans.ttf and DejaVuSans-Bold.ttf in this directory are
+the DejaVu fonts, copyright (c) 2003 by Bitstream, Inc. and others,
+released under the Bitstream Vera Fonts license (a free, permissive
+license that allows redistribution, including in modified form, provided
+the copyright and permission notices are kept). The full license text is
+embedded in each font file's name table and in the DejaVu project
+distribution (https://dejavu-fonts.github.io/).
+
+They are vendored here so the entry program can render text with
+nothing outside its own repository.
